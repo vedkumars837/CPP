@@ -10,10 +10,9 @@ int main() {
     int b = 30;    
     change(a);
     cout << a<< endl;
-
+    
     change(b);
     cout << b<< endl;
-
 
     return 0;
 }
